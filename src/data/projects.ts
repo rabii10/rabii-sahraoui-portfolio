@@ -45,7 +45,7 @@ export const projects = [
       "Vite",
       "CSS",
     ],
-    github: "https://github.com/rabii10",
+    github: "https://github.com/rabii10/rabii-sahraoui-portfolio",
     demo: "",
   },
 ];
