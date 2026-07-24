@@ -1,0 +1,179 @@
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.navbar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:var(--navbar-height);
+
+    background:rgba(255,255,255,.92);
+
+    backdrop-filter:blur(12px);
+
+    -webkit-backdrop-filter:blur(12px);
+
+    border-bottom:1px solid rgba(226,232,240,.7);
+
+    z-index:1000;
+
+    transition:var(--transition);
+
+}
+
+/* ========================================== */
+
+.navbar-container{
+
+    height:100%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.logo{
+
+    cursor:pointer;
+
+    user-select:none;
+
+    font-size:1.9rem;
+
+    font-weight:600;
+
+    color:var(--primary-color);
+
+    letter-spacing:.5px;
+
+    transition:var(--transition);
+
+}
+
+.logo:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:34px;
+
+}
+
+/* ==========================================
+   LINKS
+========================================== */
+
+.nav-links a{
+
+    position:relative;
+
+    cursor:pointer;
+
+    font-size:.98rem;
+
+    font-weight:500;
+
+    color:var(--text-dark);
+
+    transition:var(--transition);
+
+}
+
+/* Hover */
+
+.nav-links a:hover{
+
+    color:var(--primary-color);
+
+}
+
+/* Underline */
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary-color);
+
+    transform:translateX(-50%);
+
+    transition:var(--transition);
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+/* Active */
+
+.nav-links a.active{
+
+    color:var(--primary-color);
+
+}
+
+.nav-links a.active::after{
+
+    width:100%;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.nav-links{
+
+gap:22px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.nav-links{
+
+display:none;
+
+}
+
+}

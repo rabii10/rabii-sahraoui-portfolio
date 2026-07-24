@@ -1,0 +1,59 @@
+/* ==========================================
+   ABOUT
+========================================== */
+
+.about {
+  background: #fff;
+}
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.about-content {
+  display: flex;
+  justify-content: center;
+}
+
+.about-text {
+  max-width: 950px;
+  text-align: center;
+}
+
+.about-text p {
+  font-size: 1.08rem;
+  line-height: 2;
+  color: var(--text-light);
+  margin-bottom: 32px;
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+.about-text strong {
+  color: var(--text-dark);
+  font-weight: var(--font-semibold);
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 992px) {
+
+  .about-text {
+    max-width: 100%;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .about-text p {
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 26px;
+  }
+
+}
