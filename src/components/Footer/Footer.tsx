@@ -6,6 +6,7 @@ import {
   FaMapMarkerAlt,
   FaLinkedin,
   FaGithub,
+  FaGlobe,
 } from "react-icons/fa";
 
 function Footer() {
@@ -107,6 +108,14 @@ function Footer() {
               >
                 <FaGithub />
               </a>
+              <a
+  href="https://vercel.com/rabiisahraoui/rabii-sahraoui-portfolio"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Portfolio"
+>
+  <FaGlobe />
+</a>
 
             </div>
 
