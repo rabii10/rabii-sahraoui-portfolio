@@ -109,7 +109,7 @@ function Footer() {
                 <FaGithub />
               </a>
               <a
-  href="https://vercel.com/rabiisahraoui/rabii-sahraoui-portfolio"
+  href="https://rabii-sahraoui-portfolio.vercel.app/"
   target="_blank"
   rel="noopener noreferrer"
   aria-label="Portfolio"
