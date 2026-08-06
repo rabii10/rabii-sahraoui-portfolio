@@ -37,17 +37,22 @@ import {
   FaShieldAlt,
   FaKey,
   FaServer,
+  FaRobot,
+  FaBrain,
 } from "react-icons/fa";
 
 import { VscVscode } from "react-icons/vsc";
 import { TbBrandDocker } from "react-icons/tb";
 
 export const skills = [
+
   // ==========================
-  // Languages
+  // Programming Languages
   // ==========================
+
   {
-    category: "Languages",
+    category: "Programming Languages",
+
     items: [
       { name: "Java", icon: FaJava },
       { name: "JavaScript", icon: SiJavascript },
@@ -60,10 +65,12 @@ export const skills = [
   },
 
   // ==========================
-  // Frameworks
+  // Frameworks & Libraries
   // ==========================
+
   {
     category: "Frameworks & Libraries",
+
     items: [
       { name: "React.js", icon: SiReact },
       { name: "React Native", icon: SiReact },
@@ -78,13 +85,15 @@ export const skills = [
   // ==========================
   // Cybersecurity
   // ==========================
+
   {
     category: "Cybersecurity",
+
     items: [
       { name: "Kali Linux", icon: SiKalilinux },
       { name: "Wireshark", icon: SiWireshark },
       { name: "Nmap", icon: FaNetworkWired },
-      { name: "BurpSuite", icon: FaShieldAlt },
+      { name: "Burp Suite", icon: FaShieldAlt },
       { name: "Metasploit", icon: FaBug },
       { name: "John the Ripper", icon: FaKey },
       { name: "Ettercap", icon: FaBug },
@@ -93,10 +102,30 @@ export const skills = [
   },
 
   // ==========================
+  // Artificial Intelligence
+  // ==========================
+
+  {
+    category: "Artificial Intelligence",
+
+    items: [
+      { name: "Generative AI", icon: FaRobot },
+      { name: "Large Language Models (LLMs)", icon: FaBrain },
+      { name: "Prompt Engineering", icon: FaBrain },
+      { name: "OpenAI API", icon: FaRobot },
+      { name: "LLM Integration", icon: FaBrain },
+      { name: "AI-assisted Development", icon: FaRobot },
+      { name: "GitHub Copilot", icon: SiGithub },
+    ],
+  },
+
+  // ==========================
   // OT / ICS Security
   // ==========================
+
   {
     category: "OT / ICS Security",
+
     items: [
       { name: "Node-RED", icon: SiNodered },
       { name: "Modbus TCP", icon: FaNetworkWired },
@@ -107,8 +136,10 @@ export const skills = [
   // ==========================
   // Network & Firewall
   // ==========================
+
   {
     category: "Network & Firewall",
+
     items: [
       { name: "pfSense", icon: FaServer },
       { name: "iptables", icon: FaNetworkWired },
@@ -116,10 +147,12 @@ export const skills = [
   },
 
   // ==========================
-  // DevOps
+  // DevOps & Containerization
   // ==========================
+
   {
     category: "DevOps & Containerization",
+
     items: [
       { name: "Docker", icon: SiDocker },
       { name: "Docker Compose", icon: TbBrandDocker },
@@ -131,8 +164,10 @@ export const skills = [
   // ==========================
   // Databases
   // ==========================
+
   {
     category: "Databases",
+
     items: [
       { name: "MongoDB", icon: SiMongodb },
       { name: "MySQL", icon: SiMysql },
@@ -140,24 +175,30 @@ export const skills = [
   },
 
   // ==========================
-  // Cloud
+  // Cloud Platforms
   // ==========================
+
   {
     category: "Cloud Platforms",
-    items: [{ name: "Firebase", icon: SiFirebase }],
+
+    items: [
+      { name: "Firebase", icon: SiFirebase },
+    ],
   },
 
   // ==========================
-  // Tools
+  // Tools & IDEs
   // ==========================
+
   {
     category: "Tools & IDEs",
+
     items: [
       { name: "VS Code", icon: VscVscode },
       { name: "Postman", icon: SiPostman },
       { name: "Android Studio", icon: SiAndroidstudio },
       { name: "IntelliJ IDEA", icon: SiIntellijidea },
-      { name: "Eclipse", icon: SiEclipseide },
+      { name: "Eclipse IDE", icon: SiEclipseide },
       { name: "VirtualBox", icon: SiVirtualbox },
       { name: "Anaconda", icon: SiAnaconda },
     ],
@@ -166,11 +207,14 @@ export const skills = [
   // ==========================
   // Operating Systems
   // ==========================
+
   {
     category: "Operating Systems",
+
     items: [
       { name: "Ubuntu", icon: SiUbuntu },
       { name: "Windows", icon: FaWindows },
     ],
   },
+
 ];

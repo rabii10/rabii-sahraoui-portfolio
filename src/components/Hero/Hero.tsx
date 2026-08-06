@@ -8,17 +8,17 @@ function Hero() {
         <h1>Rabii Sahraoui</h1>
 
         <h2>
-          Cybersecurity Expert
+          Cybersecurity Engineer
           <span>|</span>
           Full Stack Developer
         </h2>
 
         <p>
-          Welcome to Rabii Sahraoui's portfolio. Cybersecurity Expert and Full
+          Welcome to Rabii Sahraoui's portfolio. Cybersecurity Engineer and Full
           Stack Developer specializing in Network Security, OT/ICS Security and
-          Secure Software Development. Experienced in designing secure
-          applications, strengthening digital infrastructures and building
-          innovative cybersecurity solutions.
+          Secure Software Development. Experienced in designing intelligent
+          security systems, building scalable applications and integrating
+          Generative AI into modern cybersecurity workflows.
         </p>
 
         <div className="hero-buttons">

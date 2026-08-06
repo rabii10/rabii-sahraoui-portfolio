@@ -130,7 +130,7 @@ function Footer() {
           </p>
 
           <span>
-            Cybersecurity Expert | Full Stack Developer | Tunisia
+            Cybersecurity Engineer | Full Stack Developer | Tunisia
           </span>
 
         </div>
