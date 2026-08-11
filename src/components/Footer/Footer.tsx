@@ -92,7 +92,7 @@ function Footer() {
             <div className="footer-social">
 
               <a
-                href="https://www.linkedin.com/in/rabii-sahrawi-b00174315/"
+                href="https://www.linkedin.com/in/rabii-sahraoui-b00174315/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
