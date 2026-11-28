@@ -1,0 +1,165 @@
+
+/* ========================================
+   CERTIFICATIONS SECTION
+======================================== */
+
+.certifications {
+  width: 100%;
+}
+
+/* Introduction paragraph */
+
+.certifications-intro {
+  max-width: 900px;
+  margin: 30px auto 45px;
+  color: var(--text-secondary, #64748b);
+  font-size: 19px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* Certifications content */
+
+.certifications-content {
+  max-width: 950px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Individual certification row */
+
+.certification-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 25px 15px;
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.2s ease;
+}
+
+/* Shield icon */
+
+.certification-shield {
+  font-size: 22px;
+  color: var(--primary-color, #0284c7);
+  flex-shrink: 0;
+}
+
+/* Certification information */
+
+.certification-info {
+  flex: 1;
+}
+
+.certification-info h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--heading-color, #111827);
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.certification-description {
+  font-size: 15px;
+  color: var(--text-secondary, #64748b);
+  margin: 0 0 8px;
+  line-height: 1.6;
+}
+
+.certification-date {
+  font-size: 13px;
+  color: var(--text-secondary, #64748b);
+  margin: 0 0 10px;
+}
+
+/* Completed status */
+
+.certification-status {
+  display: inline-block;
+  background-color: #dcfce7;
+  color: #15803d;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+/* PDF link icon */
+
+.certification-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  color: var(--text-secondary, #64748b);
+  font-size: 18px;
+  text-decoration: none;
+  border-radius: 50%;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.certification-link:hover {
+  color: var(--primary-color, #0284c7);
+  background-color: #eff6ff;
+  transform: translateY(-2px);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+  .certifications-intro {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 25px auto 35px;
+    text-align: left;
+  }
+
+  .certification-item {
+    gap: 16px;
+    padding: 22px 5px;
+  }
+
+  .certification-info h3 {
+    font-size: 17px;
+  }
+
+  .certification-description {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .certification-item {
+    gap: 12px;
+    padding: 20px 0;
+  }
+
+  .certification-shield {
+    font-size: 19px;
+  }
+
+  .certification-info h3 {
+    font-size: 16px;
+  }
+
+  .certification-description {
+    font-size: 12px;
+  }
+
+  .certification-date {
+    font-size: 11px;
+  }
+
+  .certification-link {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+  }
+}
